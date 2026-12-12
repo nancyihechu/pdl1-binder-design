@@ -299,8 +299,8 @@ here either. Neither is in this repository. Point `AF3_MODEL_DIR` and
 **Nancy Ihechu** ([@nancyihechu](https://github.com/nancyihechu)) — design,
 execution and analysis.
 
-Collaborators: **Andrew** ([@matthewmcfall13-alt](https://github.com/matthewmcfall13-alt))
-and **Allen** ([@yw4814](https://github.com/yw4814)).
+Teammates: **Andrew McFall** ([@matthewmcfall13-alt](https://github.com/matthewmcfall13-alt))
+and **Allen Wang** ([@yw4814](https://github.com/yw4814)).
 
 ## Citation
 
