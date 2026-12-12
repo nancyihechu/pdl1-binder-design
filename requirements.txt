@@ -1,0 +1,21 @@
+# Analysis environment for this repository (Python 3.12).
+#
+# This covers everything under scripts/04_analysis/ and the Python parts of
+# scripts/01_inputs/ and scripts/05_md/ -- i.e. all the code that turns raw
+# prediction and simulation output into the tables in results/ and the plots
+# in figures/.
+#
+# It does NOT install the design model or the structure predictors; those run
+# in their own environments. See docs/TOOLS.md.
+#
+#     python -m venv .venv && source .venv/bin/activate
+#     pip install -r requirements.txt
+
+numpy==2.5.5
+scipy==1.18.1
+pandas==2.3.3
+matplotlib==3.10.7
+biotite==1.6.0          # mmCIF/PDB parsing, structure superposition
+biopython==1.88         # pairwise sequence alignment (PairwiseAligner, BLOSUM62)
+gemmi==0.7.5            # mmCIF handling for the MD preparation step
+freesasa==2.2.1         # solvent-accessible surface area (Lee & Richards)

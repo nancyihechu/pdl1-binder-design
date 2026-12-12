@@ -1,0 +1,110 @@
+{
+ "4zqk": {
+  "system": "4zqk",
+  "molecule_order": [
+   "Protein_chain_A",
+   "Protein_chain_B"
+  ],
+  "target_chain": "A",
+  "target_atom_range": [
+   1,
+   1852
+  ],
+  "binder_chain": "B",
+  "binder_atom_range": [
+   1853,
+   3610
+  ],
+  "target_is_first": true,
+  "n_atoms_system": 46386,
+  "n_atoms_protein": 3610,
+  "n_res_target": 115,
+  "n_res_binder": 114,
+  "binder_seq": "NPPTFSPALLVVTEGDNATFTCSFSNTSESFVLNWYRMSPSNQTDKLAAFPEDRSQPGQDSRFRVTQLPNGRDFHMSVVRARRNDSGTYLCGAISLAPKAQIKESLRAELRVTE",
+  "n_heavy_protein": 1815,
+  "n_heavy_target": 922,
+  "n_heavy_binder": 893,
+  "n_bb_target": 461,
+  "n_bb_binder": 457,
+  "target_resid_range": [
+   18,
+   132
+  ],
+  "binder_resid_range": [
+   33,
+   146
+  ]
+ },
+ "spread11": {
+  "system": "spread11",
+  "molecule_order": [
+   "Protein_chain_B",
+   "Protein_chain_A"
+  ],
+  "target_chain": "A",
+  "target_atom_range": [
+   1054,
+   2905
+  ],
+  "binder_chain": "B",
+  "binder_atom_range": [
+   1,
+   1053
+  ],
+  "target_is_first": false,
+  "n_atoms_system": 31320,
+  "n_atoms_protein": 2905,
+  "n_res_target": 115,
+  "n_res_binder": 68,
+  "binder_seq": "SILEDIAHMPLDAQVIYLLMKLSDTDITTLMESLGIGTLVSDQGQLSYSFSTTESNLELLYAALQEIF",
+  "n_heavy_protein": 1448,
+  "n_heavy_target": 922,
+  "n_heavy_binder": 526,
+  "n_bb_target": 461,
+  "n_bb_binder": 273,
+  "target_resid_range": [
+   1,
+   115
+  ],
+  "binder_resid_range": [
+   1,
+   68
+  ]
+ },
+ "c8_rep10": {
+  "system": "c8_rep10",
+  "molecule_order": [
+   "Protein_chain_B",
+   "Protein_chain_A"
+  ],
+  "target_chain": "A",
+  "target_atom_range": [
+   1583,
+   3434
+  ],
+  "binder_chain": "B",
+  "binder_atom_range": [
+   1,
+   1582
+  ],
+  "target_is_first": false,
+  "n_atoms_system": 51309,
+  "n_atoms_protein": 3434,
+  "n_res_target": 115,
+  "n_res_binder": 101,
+  "binder_seq": "SMLTTSSFEYTSIEGSKTTIKLHFNNGELSNIEIENAPEIQSDYLKDLAEEVAKLLIEKYGTEIPSEVPDEILQQAINTLALEFAEKHAPDSVLEAIKKEI",
+  "n_heavy_protein": 1715,
+  "n_heavy_target": 922,
+  "n_heavy_binder": 793,
+  "n_bb_target": 461,
+  "n_bb_binder": 405,
+  "target_resid_range": [
+   1,
+   115
+  ],
+  "binder_resid_range": [
+   1,
+   101
+  ]
+ }
+}

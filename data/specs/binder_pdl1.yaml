@@ -1,0 +1,29 @@
+# De-novo PD-L1 binder from 4ZQK, ~80 residues.
+#
+# Target  : PD-L1 = author chain A of PDB 4ZQK, residues 18-132 (115 residues).
+#           PD-1 (chain B) and the sodium ion were removed; see work/make_target.py.
+# Hotspots: PD-L1 TYR56, MET115, TYR123 -- the three largest-contact residues of the
+#           native PD-1 interface, measured at 5 A heavy-atom cutoff (work/interface.py).
+#
+# res_id note: the reference says res_id resolves against label_seq_id, not auth_seq_id.
+# In 4zqk_pdl1_chainA.cif the two coincide (both 18-132), verified by spot-check, so
+# these are simultaneously the literature PD-L1 numbers. Against RAW 4ZQK they would
+# NOT coincide (label_seq 1-115, offset 17) and these ids would be wrong.
+#
+# Follows the repository default for protein binders: target backbone-only internal
+# geometry (C_CRDGRP), full target sequence (C_SEQ), hotspots (C_HOT).
+pdl1_binder_80:
+  input: 4zqk_pdl1_chainA.cif          # resolved relative to THIS file's directory
+  contig: "75-85, /0, A18-132"         # ~80-residue de-novo binder chain, then the whole target
+  conditions:
+    C_CRDGRP:                          # one rigid group, internal geometry only, pose free
+      1:
+        - select: "sel('A/*/*/[N,CA,C,O]') and not has_nan_coord()"
+    C_SEQ:                             # target sequence is known
+      true:
+        - select: "sel('A')"
+    C_HOT:                             # atom-level hotspots: PD-L1 sidechain atoms to engage
+      true:
+        - select: "sel('A/*/56/[CG,OH]')"    # TYR56  -- minD 3.55 A to PD-1 ALA132/GLN133/ILE134
+        - select: "sel('A/*/115/[CG,SD]')"   # MET115 -- minD 3.79 A to PD-1 ILE126/LEU128/ILE134
+        - select: "sel('A/*/123/[CD2,OH]')"  # TYR123 -- minD 2.70 A to PD-1 TYR68/ILE126/ILE134

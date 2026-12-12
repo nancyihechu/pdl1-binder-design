@@ -1,0 +1,853 @@
+{
+ "thresholds": {
+  "buns": 2,
+  "chg": 2,
+  "hb": 14,
+  "bsa": 1570.59,
+  "cys": 0
+ },
+ "per_set": {
+  "A": {
+   "blocking": 639,
+   "folds": 164,
+   "all5": 2,
+   "all5_folds": 2,
+   "four": 62,
+   "four_folds": 39,
+   "four_missing": {
+    "|net charge|": 47,
+    "buried unsat polars": 11,
+    "free cysteines": 1,
+    "interface H-bonds": 2,
+    "buried area": 1
+   },
+   "all5_ids": [
+    "pdl1_50_70_spread_4_job3",
+    "pdl1_71_95_spread_124_job3"
+   ],
+   "four_ids": [
+    [
+     "pdl1_50_70_spread_90_job1",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_196_job3",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_152_job0",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_spread_121_job0",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_77_job1",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_99_job3",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_39_job2",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_50_70_spread_88_job2",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_28_job3",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_6_job3",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_249_job2",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_59_job1",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_spread_225_job1",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_96_120_spread_147_job2",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_139_job3",
+     "|net charge|"
+    ],
+    [
+     "pdl1_96_120_spread_137_job1",
+     "free cysteines"
+    ],
+    [
+     "pdl1_50_70_spread_266_job3",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_10_job2",
+     "|net charge|"
+    ],
+    [
+     "pdl1_96_120_spread_49_job3",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_spread_80_job2",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_50_70_spread_22_job3",
+     "|net charge|"
+    ],
+    [
+     "pdl1_96_120_spread_15_job1",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_50_70_spread_78_job3",
+     "|net charge|"
+    ],
+    [
+     "pdl1_96_120_spread_46_job0",
+     "|net charge|"
+    ],
+    [
+     "pdl1_96_120_spread_170_job3",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_spread_122_job2",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_19_job1",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_164_job2",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_spread_213_job3",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_111_job3",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_spread_71_job1",
+     "|net charge|"
+    ],
+    [
+     "pdl1_96_120_spread_209_job0",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_94_job3",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_71_95_spread_202_job0",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_5_job2",
+     "interface H-bonds"
+    ],
+    [
+     "pdl1_50_70_spread_185_job1",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_71_95_spread_267_job3",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_107_job3",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_spread_172_job1",
+     "|net charge|"
+    ],
+    [
+     "pdl1_96_120_spread_31_job1",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_131_job1",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_92_job2",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_50_70_spread_215_job2",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_108_job1",
+     "|net charge|"
+    ],
+    [
+     "pdl1_96_120_spread_274_job1",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_spread_85_job0",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_217_job2",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_spread_50_job2",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_spread_27_job3",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_50_70_focused_2_job2",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_nohot_120_job1",
+     "|net charge|"
+    ],
+    [
+     "pdl1_96_120_spread_32_job0",
+     "interface H-bonds"
+    ],
+    [
+     "pdl1_96_120_spread_87_job3",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_spread_101_job3",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_50_70_focused_34_job1",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_spread_187_job1",
+     "buried area"
+    ],
+    [
+     "pdl1_71_95_focused_262_job3",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_nohot_13_job3",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_50_70_focused_108_job0",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_241_job1",
+     "|net charge|"
+    ],
+    [
+     "pdl1_96_120_nohot_152_job2",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_71_95_focused_3_job3",
+     "|net charge|"
+    ]
+   ]
+  },
+  "B": {
+   "blocking": 329,
+   "folds": 118,
+   "all5": 3,
+   "all5_folds": 3,
+   "four": 30,
+   "four_folds": 18,
+   "four_missing": {
+    "buried unsat polars": 13,
+    "|net charge|": 16,
+    "interface H-bonds": 1
+   },
+   "all5_ids": [
+    "pdl1_71_95_spread_13_job3",
+    "pdl1_71_95_spread_212_job0",
+    "pdl1_71_95_spread_266_job3"
+   ],
+   "four_ids": [
+    [
+     "pdl1_50_70_spread_26_job0",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_96_120_spread_95_job3",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_71_95_spread_124_job0",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_spread_45_job0",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_spread_39_job2",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_71_95_spread_145_job3",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_96_120_nohot_58_job1",
+     "interface H-bonds"
+    ],
+    [
+     "pdl1_71_95_spread_129_job2",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_71_95_spread_89_job2",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_96_120_spread_18_job1",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_spread_167_job3",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_71_95_spread_274_job1",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_254_job3",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_spread_183_job1",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_spread_75_job0",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_spread_38_job3",
+     "|net charge|"
+    ],
+    [
+     "pdl1_96_120_spread_139_job0",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_96_120_spread_243_job0",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_50_70_spread_68_job1",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_272_job0",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_spread_100_job0",
+     "|net charge|"
+    ],
+    [
+     "pdl1_96_120_spread_224_job2",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_spread_272_job3",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_71_95_spread_11_job2",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_50_70_spread_208_job2",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_spread_69_job1",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_spread_145_job0",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_71_95_spread_37_job2",
+     "|net charge|"
+    ],
+    [
+     "pdl1_96_120_focused_214_job2",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_spread_117_job0",
+     "buried unsat polars"
+    ]
+   ]
+  },
+  "C": {
+   "blocking": 620,
+   "folds": 151,
+   "all5": 0,
+   "all5_folds": 0,
+   "four": 43,
+   "four_folds": 31,
+   "four_missing": {
+    "|net charge|": 29,
+    "buried unsat polars": 13,
+    "interface H-bonds": 1
+   },
+   "all5_ids": [],
+   "four_ids": [
+    [
+     "pdl1_50_70_spread_0_job2",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_85_job0",
+     "|net charge|"
+    ],
+    [
+     "pdl1_96_120_spread_270_job3",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_spread_153_job1",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_54_job1",
+     "|net charge|"
+    ],
+    [
+     "pdl1_96_120_spread_207_job3",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_50_70_spread_196_job2",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_257_job1",
+     "interface H-bonds"
+    ],
+    [
+     "pdl1_96_120_spread_169_job1",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_50_70_spread_207_job2",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_50_70_spread_156_job2",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_96_120_spread_27_job1",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_55_job3",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_spread_112_job0",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_50_70_spread_239_job1",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_186_job1",
+     "|net charge|"
+    ],
+    [
+     "pdl1_96_120_spread_150_job2",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_spread_94_job3",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_239_job0",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_194_job1",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_spread_125_job3",
+     "|net charge|"
+    ],
+    [
+     "pdl1_96_120_spread_216_job1",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_96_120_spread_225_job2",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_50_70_spread_234_job3",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_240_job2",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_spread_9_job0",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_50_70_spread_105_job0",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_focused_176_job0",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_180_job3",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_260_job0",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_50_70_spread_52_job0",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_90_job3",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_133_job1",
+     "|net charge|"
+    ],
+    [
+     "pdl1_96_120_spread_233_job0",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_50_70_spread_235_job3",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_1_job2",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_169_job1",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_nohot_221_job1",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_50_70_spread_114_job1",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_spread_46_job0",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_focused_33_job0",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_96_120_spread_236_job0",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_71_95_spread_201_job2",
+     "|net charge|"
+    ]
+   ]
+  },
+  "D": {
+   "blocking": 269,
+   "folds": 76,
+   "all5": 1,
+   "all5_folds": 1,
+   "four": 25,
+   "four_folds": 15,
+   "four_missing": {
+    "buried unsat polars": 16,
+    "|net charge|": 8,
+    "interface H-bonds": 1
+   },
+   "all5_ids": [
+    "pdl1_50_70_focused_206_job1"
+   ],
+   "four_ids": [
+    [
+     "pdl1_96_120_spread_44_job2",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_50_70_spread_131_job0",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_71_95_spread_110_job0",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_50_70_spread_149_job1",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_96_120_spread_89_job2",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_50_70_spread_25_job0",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_239_job1",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_170_job2",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_spread_177_job1",
+     "interface H-bonds"
+    ],
+    [
+     "pdl1_50_70_spread_131_job3",
+     "|net charge|"
+    ],
+    [
+     "pdl1_96_120_spread_108_job0",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_71_95_spread_223_job2",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_96_120_spread_2_job0",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_50_70_spread_38_job0",
+     "|net charge|"
+    ],
+    [
+     "pdl1_50_70_spread_126_job0",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_spread_107_job2",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_spread_9_job0",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_96_120_nohot_186_job1",
+     "|net charge|"
+    ],
+    [
+     "pdl1_71_95_spread_120_job0",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_96_120_focused_20_job3",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_71_95_spread_150_job2",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_71_95_spread_60_job1",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_96_120_spread_90_job0",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_96_120_spread_2_job2",
+     "buried unsat polars"
+    ],
+    [
+     "pdl1_71_95_spread_200_job3",
+     "buried unsat polars"
+    ]
+   ]
+  },
+  "E": {
+   "blocking": 302,
+   "folds": 60,
+   "all5": 0,
+   "all5_folds": 0,
+   "four": 28,
+   "four_folds": 17,
+   "four_missing": {
+    "|net charge|": 21,
+    "buried unsat polars": 7
+   },
+   "all5_ids": [],
+   "four_ids": [
+    [
+     "f07__pdl1_50_70_spread_30_job3_generated_rep0_job1",
+     "|net charge|"
+    ],
+    [
+     "f05__pdl1_71_95_nohot_99_job3_generated_rep0_job0",
+     "buried unsat polars"
+    ],
+    [
+     "f05__pdl1_50_70_spread_250_job0_generated_rep0_job1",
+     "buried unsat polars"
+    ],
+    [
+     "f05__pdl1_50_70_spread_131_job0_generated_rep0_job3",
+     "buried unsat polars"
+    ],
+    [
+     "f03__pdl1_96_120_spread_10_job3_generated_rep0_job3",
+     "|net charge|"
+    ],
+    [
+     "f03__pdl1_71_95_spread_149_job2_generated_rep0_job0",
+     "|net charge|"
+    ],
+    [
+     "f05__pdl1_71_95_spread_114_job2_generated_rep0_job0",
+     "buried unsat polars"
+    ],
+    [
+     "f03__pdl1_71_95_spread_110_job0_generated_rep0_job1",
+     "buried unsat polars"
+    ],
+    [
+     "f03__pdl1_71_95_spread_110_job0_generated_rep0_job3",
+     "|net charge|"
+    ],
+    [
+     "f03__pdl1_71_95_spread_149_job2_generated_rep0_job2",
+     "|net charge|"
+    ],
+    [
+     "f03__pdl1_96_120_spread_161_job0_generated_rep0_job0",
+     "|net charge|"
+    ],
+    [
+     "f05__pdl1_96_120_spread_17_job0_generated_rep0_job3",
+     "|net charge|"
+    ],
+    [
+     "f03__pdl1_50_70_spread_131_job3_generated_rep0_job2",
+     "|net charge|"
+    ],
+    [
+     "f03__pdl1_50_70_spread_239_job1_generated_rep0_job3",
+     "|net charge|"
+    ],
+    [
+     "f07__pdl1_71_95_spread_257_job0_generated_rep0_job1",
+     "|net charge|"
+    ],
+    [
+     "f03__pdl1_50_70_spread_189_job1_generated_rep0_job3",
+     "|net charge|"
+    ],
+    [
+     "f03__pdl1_71_95_spread_230_job1_generated_rep0_job2",
+     "buried unsat polars"
+    ],
+    [
+     "f05__pdl1_50_70_spread_120_job0_generated_rep0_job0",
+     "|net charge|"
+    ],
+    [
+     "f05__pdl1_96_120_spread_2_job0_generated_rep0_job1",
+     "buried unsat polars"
+    ],
+    [
+     "f05__pdl1_96_120_spread_3_job0_generated_rep0_job3",
+     "|net charge|"
+    ],
+    [
+     "f07__pdl1_50_70_spread_239_job1_generated_rep0_job1",
+     "|net charge|"
+    ],
+    [
+     "f05__pdl1_71_95_spread_111_job1_generated_rep0_job0",
+     "|net charge|"
+    ],
+    [
+     "f07__pdl1_71_95_spread_119_job3_generated_rep0_job0",
+     "|net charge|"
+    ],
+    [
+     "f05__pdl1_71_95_spread_183_job2_generated_rep0_job3",
+     "|net charge|"
+    ],
+    [
+     "f07__pdl1_96_120_focused_271_job0_generated_rep0_job1",
+     "|net charge|"
+    ],
+    [
+     "f07__pdl1_71_95_focused_73_job3_generated_rep0_job1",
+     "|net charge|"
+    ],
+    [
+     "f05__pdl1_50_70_spread_203_job3_generated_rep0_job0",
+     "|net charge|"
+    ],
+    [
+     "f07__pdl1_50_70_spread_132_job3_generated_rep0_job3",
+     "|net charge|"
+    ]
+   ]
+  }
+ }
+}

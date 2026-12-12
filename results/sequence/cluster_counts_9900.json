@@ -1,0 +1,134 @@
+{
+ "n_designs": {
+  "all9900": 9900,
+  "bothpass": 1981
+ },
+ "fold_reference": {
+  "generated_9900": 561,
+  "bothpass_1981": 193
+ },
+ "counts": {
+  "covmode0_c0.8_id0.9": {
+   "all9900": 9763,
+   "bothpass1981": 1978
+  },
+  "covmode0_c0.8_id0.7": {
+   "all9900": 9093,
+   "bothpass1981": 1963
+  },
+  "covmode0_c0.8_id0.5": {
+   "all9900": 7852,
+   "bothpass1981": 1904
+  },
+  "covmode0_c0.8_id0.3": {
+   "all9900": 6628,
+   "bothpass1981": 1753
+  },
+  "covmode0_c0.5_id0.9": {
+   "all9900": 9756,
+   "bothpass1981": 1978
+  },
+  "covmode0_c0.5_id0.7": {
+   "all9900": 9050,
+   "bothpass1981": 1963
+  },
+  "covmode0_c0.5_id0.5": {
+   "all9900": 7286,
+   "bothpass1981": 1864
+  },
+  "covmode0_c0.5_id0.3": {
+   "all9900": 5577,
+   "bothpass1981": 1554
+  },
+  "covmode1_c0.8_id0.9": {
+   "all9900": 9761,
+   "bothpass1981": 1978
+  },
+  "covmode1_c0.8_id0.7": {
+   "all9900": 9065,
+   "bothpass1981": 1963
+  },
+  "covmode1_c0.8_id0.5": {
+   "all9900": 7745,
+   "bothpass1981": 1900
+  },
+  "covmode1_c0.8_id0.3": {
+   "all9900": 6408,
+   "bothpass1981": 1727
+  }
+ },
+ "sizes": {
+  "covmode0_c0.8_id0.9": {
+   "max": 18,
+   "top10": [
+    18,
+    7,
+    5,
+    5,
+    5,
+    5,
+    4,
+    4,
+    4,
+    4
+   ],
+   "singletons": 9676,
+   "median": 1,
+   "mean": 1.0140325719553416
+  },
+  "covmode0_c0.8_id0.7": {
+   "max": 83,
+   "top10": [
+    83,
+    63,
+    61,
+    53,
+    50,
+    38,
+    36,
+    31,
+    28,
+    26
+   ],
+   "singletons": 8899,
+   "median": 1,
+   "mean": 1.0887495875948532
+  },
+  "covmode0_c0.8_id0.5": {
+   "max": 311,
+   "top10": [
+    311,
+    144,
+    104,
+    71,
+    62,
+    55,
+    50,
+    43,
+    35,
+    33
+   ],
+   "singletons": 7319,
+   "median": 1.0,
+   "mean": 1.260825267447784
+  },
+  "covmode0_c0.8_id0.3": {
+   "max": 304,
+   "top10": [
+    304,
+    253,
+    242,
+    209,
+    82,
+    59,
+    59,
+    52,
+    52,
+    47
+   ],
+   "singletons": 5839,
+   "median": 1.0,
+   "mean": 1.4936632468316233
+  }
+ }
+}

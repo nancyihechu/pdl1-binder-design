@@ -1,0 +1,45 @@
+# PROJECT5 figures. Clean renders, no text: labels are composited afterwards with ffmpeg
+# drawtext, because ChimeraX 1.7's 2dlabel point size does not scale predictably with
+# "save width/height" (size 9 rendered ~110 px tall at 2400x1800).
+set bgColor white
+graphics silhouettes true width 1.5
+lighting soft
+# 'camera ortho' is NOT used: it crashes headless in 1.7
+# (OffScreenRenderingContext has no .stereo attribute).
+
+# ---------- model #1 : 4ZQK, MODELLER-completed.  A = PD-L1, B = PD-1 ----------
+open /path/to/PROJECT5/work/md/prep/4zqk_complete.pdb
+hide #1 atoms
+show #1 cartoons
+surface #1/A
+color #1/A #bdb8ae
+surface #1/B
+color #1/B #4c78a8
+transparency #1/B 60 surfaces
+color #1/B #2a4f78 cartoons
+
+# camera: +x along the PD-L1 -> PD-1 centroid vector, up = PD-L1 principal axis
+# orthogonalised against it, so the interface is seen edge-on, between the partners.
+view matrix camera 0.93756,-0.17880,-0.29835,-33.09625,-0.33970,-0.65497,-0.67499,-17.51869,-0.07472,0.73419,-0.67482,42.05421
+view
+zoom 1.18
+save /path/to/PROJECT5/work/md/figs/_raw_fig1.png width 2400 height 1800 supersample 3
+
+# ---------- figure 2 : add B2 (c8_rep10), aligned on the SHARED PD-L1 backbone ----------
+open /path/to/PROJECT5/work/md/prep/c8_rep10_complete.pdb
+hide #2 atoms
+hide #2 cartoons
+# mmaker superimposes on PD-L1 and moves the WHOLE of model #2, carrying the binder with it
+mmaker #2/A to #1/A
+# model #2's own PD-L1 copy is hidden: PD-L1 is drawn once, from 4ZQK
+show #2/B cartoons
+color #2/B #a93226 cartoons
+surface #2/B
+color #2/B #e8743b
+transparency #2/B 74 surfaces
+# camera unchanged from figure 1 -- do NOT re-fit, the two panels must match
+view matrix camera 0.93756,-0.17880,-0.29835,-33.09625,-0.33970,-0.65497,-0.67499,-17.51869,-0.07472,0.73419,-0.67482,42.05421
+view
+zoom 1.18
+save /path/to/PROJECT5/work/md/figs/_raw_fig2.png width 2400 height 1800 supersample 3
+exit

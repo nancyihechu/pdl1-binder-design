@@ -1,0 +1,21 @@
+# Conda equivalent of requirements.txt, for the analysis environment.
+#
+#     conda env create -f environment.yml
+#     conda activate pdl1-analysis
+#
+# freesasa is pip-only on conda-forge for this version; it is listed under pip.
+name: pdl1-analysis
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy=2.5.5
+  - scipy=1.18.1
+  - pandas=2.3.3
+  - matplotlib=3.10.7
+  - biotite=1.6.0
+  - biopython=1.88
+  - gemmi=0.7.5
+  - pip
+  - pip:
+      - freesasa==2.2.1

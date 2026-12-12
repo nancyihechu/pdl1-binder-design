@@ -1,0 +1,33 @@
+# PD-L1 binder, ~80 residues -- C_CRD variant of inputs/binder_pdl1.yaml.
+#
+# WHY THIS FILE EXISTS: the requested test was "C_CRDGRP group 0 instead of group 1".
+# That is IMPOSSIBLE -- src/rfproteina/inference_utils/condition_spec.py:384 enforces
+# `0 < int(value)` and raises
+#     "C_CRDGRP requires an integer ID from 1 to 32767; reserved IDs are not editable."
+# Group 0 is CoordinateGroup.KNOWN_ABSOLUTE_COORDS, a reserved sentinel, not a settable group.
+#
+# The documented way to populate C_CRD is to condition on C_CRD directly:
+#   docs/reference/yaml-json.md -- "C_CRD | coordinate | true/false | atoms |
+#   Boolean selection; stores the atom's real coordinate."
+#   "C_CRD and C_SEQ are the two conditions that take boolean selections directly."
+# So this file swaps the C_CRDGRP block for a C_CRD block over the SAME atom selection.
+# Everything else is byte-identical to binder_pdl1.yaml.
+#
+# SEMANTIC DIFFERENCE, not just a config difference: C_CRDGRP group 1 gives the model the
+# target's internal geometry with its absolute pose FREE. C_CRD gives absolute coordinates,
+# so the target's position and orientation are FIXED in the global frame.
+pdl1_binder_80_ccrd:
+  input: 4zqk_pdl1_chainA.cif          # resolved relative to THIS file's directory
+  contig: "75-85, /0, A18-132"         # ~80-residue de-novo binder chain, then the whole target
+  conditions:
+    C_CRD:                             # absolute backbone coordinates: target pose FIXED
+      true:
+        - select: "sel('A/*/*/[N,CA,C,O]') and not has_nan_coord()"
+    C_SEQ:                             # target sequence is known
+      true:
+        - select: "sel('A')"
+    C_HOT:                             # atom-level hotspots: PD-L1 sidechain atoms to engage
+      true:
+        - select: "sel('A/*/56/[CG,OH]')"    # TYR56
+        - select: "sel('A/*/115/[CG,SD]')"   # MET115
+        - select: "sel('A/*/123/[CD2,OH]')"  # TYR123

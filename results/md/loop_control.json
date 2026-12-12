@@ -1,0 +1,34 @@
+{
+ "all": {
+  "per_replicate": [
+   1.843,
+   1.861,
+   2.442
+  ],
+  "sd_within": [
+   0.167,
+   0.149,
+   0.253
+  ],
+  "mean": 2.049,
+  "spread": 0.599,
+  "mean_within_sd": 0.19,
+  "agree": false
+ },
+ "noloop": {
+  "per_replicate": [
+   1.202,
+   1.375,
+   1.272
+  ],
+  "sd_within": [
+   0.121,
+   0.121,
+   0.1
+  ],
+  "mean": 1.283,
+  "spread": 0.173,
+  "mean_within_sd": 0.114,
+  "agree": false
+ }
+}
